@@ -1,0 +1,29 @@
+# ============================================================
+# Plant Monitor — Python Dependencies
+# ============================================================
+# Install on Raspberry Pi OS:
+#   pip install -r requirements.txt
+
+# --- DHT22 (Temperature + Humidity) ---
+# Option A: Legacy Adafruit library (works on all Pi models)
+Adafruit_DHT>=1.4.0
+
+# Option B (uncomment if using CircuitPython/Blinka):
+# adafruit-circuitpython-dht>=3.7.0
+# adafruit-blinka>=8.0.0
+
+# --- BH1750 (Light Intensity via I²C) ---
+smbus2>=0.4.1
+
+# --- MCP3008 ADC / Soil Sensor (via SPI) ---
+spidev>=3.5
+
+# --- HTTP (optional, improves API sending) ---
+requests>=2.28.0
+
+# --- Scheduling (optional: advanced cron-style scheduling) ---
+# schedule>=1.2.0   # uncomment if you want cron-style syntax
+
+# --- Development / testing (not needed on Pi) ---
+# pytest>=7.0
+# pytest-mock>=3.0

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "timestamp": "2026-04-21T10:15:00+00:00",
+  "device_id": "pi-plant-01",
+  "location": "indoor-grow-room",
+  "sensors": {
+    "environment": {
+      "temperature_c": 23.4,
+      "temperature_f": 74.12,
+      "humidity": 61.2,
+      "sensor_model": "DHT22"
+    },
+    "light": {
+      "light_lux": 4320.5,
+      "sensor_model": "BH1750FVI"
+    },
+    "soil": {
+      "soil_moisture_raw": 395,
+      "soil_moisture_percent": 66.5,
+      "soil_moisture_voltage": 1.274,
+      "sensor_model": "Capacitive v1.2 + MCP3008"
+    }
+  },
+  "status": {
+    "temperature": "ok",
+    "humidity": "ok",
+    "light": "ok",
+    "soil": "ok",
+    "overall": "ok"
+  }
+}
